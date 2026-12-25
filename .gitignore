@@ -1,0 +1,46 @@
+# =========================
+# Environment and secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =========================
+# Java / Maven
+# =========================
+*.class
+*.jar
+*.war
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Node.js / React
+# =========================
+node_modules/
+dist/
+build/
+.npm/
+*.log
+npm-debug.log*
+
+# =========================
+# IDEs
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Test and coverage reports
+# =========================
+coverage/
